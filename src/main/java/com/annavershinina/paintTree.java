@@ -20,9 +20,9 @@ public class paintTree {
         WebElement spray = driver.findElement(By.cssSelector("[title='Распылитель']"));
       //  WebElement brush = tools.findElement(By.cssSelector("[title='Кисть']"));
 
-        WebElement backgroundcolor = driver.findElement(By.cssSelector("[data-color ='rgb(0,64,128)']"));
-        WebElement treecolor = driver.findElement(By.cssSelector("[data-color = 'rgb(0,128,0)']"));
-        WebElement spraycolor = driver.findElement(By.cssSelector("[data-color ='rgb(255,255,255)']"));
+        WebElement backgroundcolor = driver.findElement(By.cssSelector("[data-color ='hsla(200deg, 100%, 25%, 100)']"));
+        WebElement treecolor = driver.findElement(By.cssSelector("[data-color = '#04ce1f"));
+        WebElement spraycolor = driver.findElement(By.cssSelector("[data-color ='hsla(200deg, 100%, 100%, 100)']"));
 
         new Actions(driver)
                 .clickAndHold(canvas)
